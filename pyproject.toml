@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aegis-security-platform"
+version = "0.0.1"
+description = "Student research project: static analysis of insecure Python patterns (CodeGuard)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+codeguard = "codeguard.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["codeguard*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
