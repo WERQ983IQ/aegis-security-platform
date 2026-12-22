@@ -1,0 +1,24 @@
+{
+ "file": "AI_Heat_District.blend",
+ "size_mb": 88.6,
+ "blender": "4.5.18 LTS",
+ "objects": 3094,
+ "mesh_objects": 2766,
+ "unique_meshes": 153,
+ "materials": 58,
+ "images": 46,
+ "packed": 46,
+ "tris_unique": 2049760,
+ "tris_instanced": 32605200,
+ "cameras": 16,
+ "view_layers": [
+  "Open Cutaway",
+  "Closed District",
+  "Heat Flow Overlay"
+ ],
+ "errors": [],
+ "warnings": [],
+ "info": [
+  "UV density outside 0.6-1.6x metric: [('MS_Backdrop', [0.21, 1.0]), ('NET_District_Front', [0.69, 1.83]), ('NET_District_Rear', [0.69, 1.83]), ('NET_Source_Inner', [0.68, 1.87]), ('NET_Source_Outer', [0.69, 1.83]), ('ST_Backdrop', [0.21, 1.0])]"
+ ]
+}
