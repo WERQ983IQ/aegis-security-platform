@@ -1,0 +1,21 @@
+{
+ "file": "Robotic_Cell_Therapy_Lab_Illustrative.blend",
+ "size_mb": 14.6,
+ "blender": "4.5.18 LTS",
+ "objects": 261,
+ "mesh_objects": 133,
+ "unique_meshes": 24,
+ "materials": 19,
+ "images": 11,
+ "packed": 11,
+ "tris_unique": 200348,
+ "tris_instanced": 565828,
+ "cameras": 15,
+ "view_layers": [
+  "Closed",
+  "Ortho"
+ ],
+ "errors": [],
+ "warnings": [],
+ "info": []
+}
