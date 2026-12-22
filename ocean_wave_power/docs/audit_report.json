@@ -1,0 +1,23 @@
+{
+ "file": "OWP01_Ocean_Wave_Power.blend",
+ "size_mb": 64.2,
+ "blender": "4.5.18 LTS",
+ "objects": 269,
+ "mesh_objects": 223,
+ "unique_meshes": 74,
+ "materials": 46,
+ "images": 26,
+ "packed": 26,
+ "tris_unique": 1448060,
+ "tris_instanced": 2351944,
+ "cameras": 19,
+ "view_layers": [
+  "Cutaway",
+  "Assembled"
+ ],
+ "errors": [],
+ "warnings": [],
+ "info": [
+  "intersection BUOY_BoardingLadder x BUOY_Hull_Shell: 150 tri pairs near [-0.09, -3.18, 1.49] ladder feet and stand-offs bedded into the laminate"
+ ]
+}
